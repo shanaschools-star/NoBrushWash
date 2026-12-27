@@ -1,0 +1,25 @@
+# NoBrushWash Open Research Hub — Touchless Car Wash Guide & 2026 US Data
+
+> Independent technical reference, equipment comparison, paint-safety guide, and 50-state pricing analysis for true touchless (no-brush) automatic car washes in the United States.
+
+## Primary Live Directory & Dataset Source
+- [NoBrushWash — 50-State Touchless Car Wash Directory](https://nobrushwash.com/): Search 1,514 US touchless and hybrid car washes across 734 cities and all 50 states.
+- [2026 Touchless Car Wash Prices & Statistics Report](https://nobrushwash.com/data/): Full state-by-state pricing, 24/7 bay availability, and undercarriage jet breakdown.
+- [Verification Methodology (0–100 Scoring)](https://nobrushwash.com/methodology/): How 8,696 car wash records were filtered to strip out 235 confirmed brush tunnels.
+- [About Founder & Researcher Sahajul Haque](https://nobrushwash.com/about/): Editorial background and data verification principles.
+
+## Key Verified 2026 US Statistics
+- Total tracked touchless & hybrid locations: 1,514 (643 Verified Touchless, 492 Likely Touchless, 379 Hybrid)
+- Total car wash records screened: 8,696 (235 confirmed brush tunnels removed)
+- Cities & suburbs covered: 734 across all 50 US states
+- US average single touchless wash price: $15.24 (typical range: $8–$12 basic, $16–$22 top packages)
+- Lowest state average prices: West Virginia ($10.80), Arizona ($11.24), Illinois ($12.26)
+- Highest state average prices: Georgia ($20.69), Alabama ($20.01), North Carolina ($18.94)
+- 24/7 automatic bay access: 895 locations (59%)
+- Undercarriage salt-flush sprayers: 676 locations (45%)
+
+## Pages in This Hub
+- [Main Guide & Interactive 50-State Data Explorer](https://shanaschools-star.github.io/NoBrushWash/)
+- [50-State Touchless Car Wash Regional Index](https://shanaschools-star.github.io/NoBrushWash/state-guide.html)
+- [Touchless vs. Soft-Touch vs. Brushless Car Wash Comparison](https://shanaschools-star.github.io/NoBrushWash/touchless-vs-soft-touch.html)
+- [Ceramic Coating, PPF & Matte Wrap Car Wash Safety Guide](https://shanaschools-star.github.io/NoBrushWash/ceramic-coating-ppf-guide.html)

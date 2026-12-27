@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://shanaschools-star.github.io/NoBrushWash/sitemap.xml
